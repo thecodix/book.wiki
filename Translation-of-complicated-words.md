@@ -11,6 +11,8 @@ Data race = Condicion de carrera.
 
 Concurrency = Concurrencia.
 
+File = Fichero
+
 Programmer = ???
 
 Driver = ???
