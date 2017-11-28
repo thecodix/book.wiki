@@ -10,3 +10,5 @@ Memory safety = Seguridad en el manejo de memoria (Again not happy with this one
 Data race = Condicion de carrera.
 
 Concurrency = Concurrencia.
+
+Programmer = ???
