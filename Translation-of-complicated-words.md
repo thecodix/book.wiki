@@ -16,3 +16,5 @@ File = Fichero
 Programmer = ???
 
 Driver = ???
+
+Trait = Rasgo
