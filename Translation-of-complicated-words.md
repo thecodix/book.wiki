@@ -18,3 +18,5 @@ Programmer = ???
 Driver = ???
 
 Trait = Rasgo
+
+Closure = Cierre ?
