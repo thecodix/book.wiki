@@ -20,3 +20,5 @@ Driver = ???
 Trait = Rasgo
 
 Closure = Cierre ?
+
+exhaust = agotar
