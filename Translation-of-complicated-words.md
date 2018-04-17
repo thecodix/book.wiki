@@ -1,15 +1,15 @@
 
-Borrowing = Prestamo.
+Borrowing = Préstamo.
 
 Concurrency = Concurrencia.
 
 Closure = Cierre ?
 
-Data race = Condicion de carrera.
+Data race = Condición de carrera.
 
 Driver = ???
 
-Exhaust = agotar
+Exhaust = Agotar
 
 File = Fichero
 
@@ -17,7 +17,7 @@ Lifetime = Tiempo de vida (I never been happy with this one but that was the bes
 
 Memory safety = Seguridad en el manejo de memoria (Again not happy with this one) .
 
-Ownership = Posesion (Originally I used "Pertenecia" in my first translation of the book but I've come to like this one more.
+Ownership = Posesión (Originally I used "Pertenecia" in my first translation of the book but I've come to like this one more.
 
 Programmer = ???
 
